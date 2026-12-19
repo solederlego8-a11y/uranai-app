@@ -580,6 +580,23 @@ def indexnow_key():
     return Response("bd252c8b8412fc9a1737a05be3a24559", mimetype="text/plain")
 
 
+@app.route("/llms.txt", methods=["GET"])
+def llms_txt():
+    """AIクローラ向けのサイト概要（llms.txt）を配信する。"""
+    base = request.url_root.rstrip("/")
+    body = (
+        "# 今日の総合鑑定\n\n"
+        "> 5項目の入力で11種の占術をまとめて鑑定する無料占いアプリ。\n\n"
+        "## Pages\n"
+        f"- [今日の総合鑑定]({base}/)\n"
+        f"- [ブログ・占術ガイド]({base}/guides)\n"
+        f"- [今日の運勢]({base}/today/)\n"
+        f"- [このサイトについて]({base}/about)\n"
+        f"- [English]({base}/en/)\n"
+    )
+    return Response(body, mimetype="text/plain")
+
+
 @app.route("/robots.txt", methods=["GET"])
 def robots_txt():
     """クローラ向けの robots.txt を配信する。"""
