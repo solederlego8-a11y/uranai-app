@@ -468,6 +468,12 @@
       h.push('<div class="ad-container ad-result-2">広告スペース</div>');
     }
 
+    h.push('<section class="card">');
+    h.push('  <h2 class="card-title">2027年の傾向と、気になっていること3つまで</h2>');
+    h.push('  <p>今日の結果に加えて、2027年の傾向を仕事・お金・人間関係で読み、質問3つへの回答まで含めた詳細鑑定書（PDF・5,000円）も用意しています。当サイト運営者のココナラ出品です。</p>');
+    h.push('  <a class="submit-button link-button" href="https://coconala.com/services/4588993" rel="nofollow">詳細鑑定書の内容を見る（ココナラ）</a>');
+    h.push('</section>');
+
     h.push('<section class="card input-card">');
     h.push('  <h2 class="card-title">今回の鑑定に使用した入力</h2>');
     h.push('  <dl class="input-list">');

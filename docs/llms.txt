@@ -2,6 +2,7 @@
 
 ## Pages
 - [今日の総合鑑定｜5項目の入力で11種の占術をまとめて鑑定](https://solederlego8-a11y.github.io/uranai-app/)
+- [2027年の運勢を11種の占術で読むとき、何が分かって何が分からないか｜今日の総合鑑定](https://solederlego8-a11y.github.io/uranai-app/blog/2027-nen-unsei-11shu-yomikata.html)
 - [このサイトについて｜今日の総合鑑定](https://solederlego8-a11y.github.io/uranai-app/about.html)
 - [ココナラ電話占いで通話が途中で切れたら？かけ直しと料金の確認点｜今日の総合鑑定](https://solederlego8-a11y.github.io/uranai-app/blog/coconala-denden-uranai-tsuwa-kireta-kakenaoshi.html)
 - [ココナラ電話占いで電話番号は相手に伝わる？アプリ通話と電話通話の違い｜今日の総合鑑定](https://solederlego8-a11y.github.io/uranai-app/blog/coconala-denwa-uranai-denwabango-tsutawaru.html)
